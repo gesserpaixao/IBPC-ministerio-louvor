@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ministério de Louvor</title>
+<meta name="description" content="Escalas, setlist, letras e cifras do Ministério de Louvor">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Aplica o tema salvo antes da primeira pintura (evita "piscar" de tema)
+  try {
+    var saved = JSON.parse(localStorage.getItem('louvor.app.v1') || '{}');
+    if (saved.theme) document.documentElement.setAttribute('data-theme', saved.theme);
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
